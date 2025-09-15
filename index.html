@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Portfolio</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #34495e;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin-bottom: 8px;
+    }
+    header p {
+      font-style: italic;
+      font-weight: 300;
+    }
+    nav {
+      margin: 20px auto;
+      text-align: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: #34495e;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #e67e22;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #34495e;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #e67e22;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .intro p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 10px 0 0 0;
+    }
+    .projects .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 20px;
+    }
+    .project {
+      background: #fff;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+    }
+    .project h3 {
+      margin-bottom: 10px;
+      color: #e67e22;
+    }
+    .project p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .skills-list li {
+      background: #e67e22;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 5px;
+      max-width: 500px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    }
+    form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+    form button {
+      background: #e67e22;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    form button:hover {
+      background: #cf711f;
+    }
+    #message {
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      color: #777;
+      font-size: 0.9rem;
+      border-top: 1px solid #ddd;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>John Doe</h1>
+    <p>Full Stack Developer & Designer</p>
+  </header>
+  <nav>
+    <a href="#intro">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="intro" class="intro">
+      <h2>About Me</h2>
+      <p>Hello! I'm Steven W, a passionate developer with experience in building modern web applications. I love solving problems and creating beautiful, user-friendly interfaces.</p>
+    </section>
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>A responsive portfolio website built using HTML, CSS, and JavaScript showcasing projects and skills.</p>
+        </div>
+        <div class="project">
+          <h3>Task Manager App</h3>
+          <p>A task management app built with React and Node.js allowing users to manage daily tasks efficiently.</p>
+        </div>
+        <div class="project">
+          <h3>Blog Platform</h3>
+          <p>A full-stack blog platform powered by Django with user authentication and rich text editing.</p>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Python</li>
+        <li>Django</li>
+        <li>Git</li>
+      </ul>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required />
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+        <label for="messageInput">Message</label>
+        <textarea id="messageInput" rows="5" required></textarea>
+        <button type="submit">Send</button>
+        <p id="message"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 John Doe. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('messageInput').value.trim();
+      const messageEl = document.getElementById('message');
+
+      // Basic validation
+      if(name === '' || email === '' || message === '') {
+        messageEl.style.color = 'red';
+        messageEl.textContent = 'Please fill in all fields.';
+        return;
+      }
+
+      // Simulate form submission
+      messageEl.style.color = 'green';
+      messageEl.textContent = `Thank you, ${name}! Your message has been sent.`;
+
+      // Reset form
+      this.reset();
+    });
+  </script>
+</body>
+</html>
